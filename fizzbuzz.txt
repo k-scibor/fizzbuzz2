@@ -1,0 +1,15 @@
+1. Najpierw sprawdzi czy liczba jest podzielna przez 3 - w przypadku liczby podzielnej przez 3 i 5, np. 15 zwróci Fizz
+2. Ponieważ nieprawidłowa kolejność powoduje błędny wynik
+3. sprawdza typ zmiennej, używamy go tu by sprawdzić czy input jest liczbą
+4. Not a Number - kiedy oczekujemy liczby a dostajemy inny typ
+5. 1: Fizz 
+Buzz 
+FizzBuzz 
+7 
+NaN
+2:
+Fizz 
+Buzz 
+Fizz
+7 
+NaN
